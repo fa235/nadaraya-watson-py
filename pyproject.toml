@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nadaraya-watson-py"
+version = "0.1.0"
+description = "Nadaraya-Watson kernel estimators for financial time-series analysis and trading."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MPL-2.0" }
+authors = [
+  { name = "Apoorva" }
+]
+keywords = ["trading", "nadaraya-watson", "kernel-estimators", "pandas", "technical-analysis", "time-series"]
+dependencies = [
+  "numpy>=1.22",
+  "pandas>=1.5"
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0"]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["nadaraya_watson*"]

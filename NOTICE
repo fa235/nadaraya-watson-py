@@ -1,0 +1,6 @@
+Nadaraya-Watson Kernel Estimators Library
+
+This is a Python implementation of Nadaraya-Watson kernel estimators for financial time-series analysis.
+
+License: Mozilla Public License 2.0
+See: https://mozilla.org/MPL/2.0/
